@@ -1,0 +1,26 @@
+WEEK 02 — STUDY-TIME STATISTICS: ACTUAL RUN OUTPUT
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks: [42, 48, 55, 62, 68, 74, 81, 88]
+Mean: 2.812500
+Median: 2.750000
+Population variance (ddof=0): 1.558594
+Sample variance (ddof=1): 1.781250
+Population standard deviation: 1.248437
+Sample standard deviation: 1.334635
+Dot product [2, 3] · [4, 5]: 23.000000
+Population covariance (hours, marks): 18.640625
+Pearson correlation (hours, marks): 0.994997
+
+OUTLIER TEST (replace 5.0 hours with 25.0 hours)
+Original mean / median / population variance: 2.812500 / 2.750000 / 1.558594
+Outlier mean / median / population variance: 5.312500 / 2.750000 / 56.246094
+
+CONSTANT-VECTOR TEST
+Constant input: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+Standard deviation: 0.000000
+Correlation with quiz marks: None (undefined because one variable has zero spread)
+
+GRADIENT DESCENT (x=[1,2,3], y=[2,4,6], initial w=0, 20 updates)
+rate=0.01: initial loss=18.666667, final loss=0.370657, final w=1.718173, loss decreased=True
+rate=0.05: initial loss=18.666667, final loss=0.000000, final w=1.999993, loss decreased=True
+rate=0.10: initial loss=18.666667, final loss=0.000000, final w=2.000000, loss decreased=True

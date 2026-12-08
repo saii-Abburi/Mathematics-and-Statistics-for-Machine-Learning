@@ -1,0 +1,13 @@
+Calculation checks
+==================
+Mean: sum(hours)/8 = 22.5000/8 = 2.8125.
+Median: average of sorted middle values (2.5 and 3.0) = 2.7500.
+Population variance: sum((x-mean)^2)/8 = 1.558594.
+Sample variance: sum((x-mean)^2)/7 = 1.781250.
+The sample variance is larger because it uses n-1 rather than n.
+Dot product: 2*4 + 3*5 = 23.
+First gradient step at rate 0.01:
+  x=[1,2,3], y=[2,4,6], w0=0.
+  gradient = 2*mean(x*(w0*x-y)) = 2*mean([-2,-8,-18]) = -56/3.
+  w1 = 0 - 0.01*(-56/3) = 0.186667.
+  Initial loss = mean([(-2)^2,(-4)^2,(-6)^2]) = 56/3 = 18.666667.

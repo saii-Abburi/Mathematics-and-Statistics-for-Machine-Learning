@@ -1,0 +1,7 @@
+case_id,input,expected_behavior,actual_behavior,result
+T01,"Study hours [1,1.5,2,2.5,3,3.5,4,5]",Mean=2.8125; median=2.75,Mean=2.8125; median=2.7500,PASS
+T02,Same study hours; population variance,ddof=0 variance=1.558594,ddof=0 variance=1.558594,PASS
+T03,"Dot product [2,3] and [4,5]",23,23,PASS
+T04,Replace 5.0 with 25.0,Mean and variance rise; median changes little,Mean 2.812->5.312; median 2.750->2.750; variance 1.559->56.246,PASS
+T05,Constant vector [5]*8 correlated with quiz marks,Return undefined safely; no divide-by-zero warning,Returned None,PASS
+T06,"Gradient descent rates 0.01, 0.05, 0.1 from w=0",Each rate should reduce loss on this convex example,0.01: 18.667->0.370657; 0.05: 18.667->0.000000; 0.1: 18.667->0.000000,PASS
